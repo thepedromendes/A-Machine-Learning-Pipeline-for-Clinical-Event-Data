@@ -168,6 +168,7 @@ The following MIMIC-III tables are used:
 ```bash
 pip install pandas numpy matplotlib scikit-learn xgboost lime
 
+```
 
 ## Technologies Used
 - Python 3.10+
@@ -175,3 +176,36 @@ pip install pandas numpy matplotlib scikit-learn xgboost lime
 - Scikit-learn
 - XGBoost
 - LIME
+
+## Project Structure
+
+```
+MIMIC-ICU-LOS-Project/
+│
+├── data/
+│ ├── PATIENTS.csv
+│ ├── ADMISSIONS.csv
+│ ├── ICUSTAYS.csv
+│ ├── DIAGNOSES_ICD.csv
+│ ├── D_ICD_DIAGNOSES.csv
+│ └── CHARTEVENTS.csv
+│
+├── notebooks/
+│ ├── 01_data_preprocessing.ipynb
+│ ├── 02_feature_engineering.ipynb
+│ ├── 03_los_prediction_models.ipynb
+│ └── 04_chartevents_analysis.ipynb
+│
+├── src/
+│ ├── data_cleaning.py
+│ ├── feature_engineering.py
+│ ├── modeling.py
+│ └── visualization.py
+│
+├── requirements.txt
+├── README.md
+└── LICENSE
+
+```
+
+
