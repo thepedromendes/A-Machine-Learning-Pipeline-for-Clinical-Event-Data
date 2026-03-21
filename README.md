@@ -195,10 +195,7 @@ MIMIC-ICU-LOS-Project/
 │ ├── mimic_code_part2.ipynb
 │ ├── mimic_code_part3.ipynb
 │ 
-│
-├── requirements.txt
-├── README.md
-└── LICENSE
+└── README.md
 
 ```
 
