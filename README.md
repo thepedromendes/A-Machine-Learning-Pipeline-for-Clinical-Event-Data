@@ -191,16 +191,10 @@ MIMIC-ICU-LOS-Project/
 │ └── CHARTEVENTS.csv
 │
 ├── notebooks/
-│ ├── 01_data_preprocessing.ipynb
-│ ├── 02_feature_engineering.ipynb
-│ ├── 03_los_prediction_models.ipynb
-│ └── 04_chartevents_analysis.ipynb
-│
-├── src/
-│ ├── data_cleaning.py
-│ ├── feature_engineering.py
-│ ├── modeling.py
-│ └── visualization.py
+│ ├── mimic_code_part1.ipynb
+│ ├── mimic_code_part2.ipynb
+│ ├── mimic_code_part3.ipynb
+│ 
 │
 ├── requirements.txt
 ├── README.md
