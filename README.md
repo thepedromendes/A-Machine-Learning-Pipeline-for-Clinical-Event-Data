@@ -167,3 +167,11 @@ The following MIMIC-III tables are used:
 
 ```bash
 pip install pandas numpy matplotlib scikit-learn xgboost lime
+
+
+## Technologies Used
+- Python 3.10+
+- Pandas, NumPy, Matplotlib
+- Scikit-learn
+- XGBoost
+- LIME
